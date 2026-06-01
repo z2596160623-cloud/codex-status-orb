@@ -1,0 +1,1 @@
+"""Status detector providers."""

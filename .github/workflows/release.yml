@@ -1,0 +1,27 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+
+jobs:
+  release:
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build
+        shell: pwsh
+        run: .\scripts\build.ps1
+      - name: Archive
+        shell: pwsh
+        run: Compress-Archive -Path dist\CodexStatusOrb\* -DestinationPath CodexStatusOrb-Windows.zip
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: CodexStatusOrb-Windows.zip
+          body_path: docs/release.md
