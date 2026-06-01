@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.1
+
+- Changed the default UI to a vertical three-light traffic signal.
+- Removed unsupported local usage cache reads; usage is now unavailable unless manually entered.
+
 ## 0.1.0
 
 - Initial public version.

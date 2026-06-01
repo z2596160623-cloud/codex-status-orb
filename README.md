@@ -76,7 +76,7 @@ pythonw -m codex_status_orb --watch
 Codex Status Orb 不伪造剩余额度。当前 Codex 的真实额度请以官方 Codex usage dashboard 为准。本项目会：
 
 - 优先显示用户手动填写的额度/刷新时间。
-- 尝试读取本机已存在的兼容 usage cache。
+- 不读取非官方、不稳定或可能过期的本地缓存。
 - 无稳定来源时显示“额度读取不可用”。
 - 允许点击打开 Codex usage dashboard。
 
