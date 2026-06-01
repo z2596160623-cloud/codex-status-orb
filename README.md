@@ -4,7 +4,7 @@
 
 Codex Status Orb is a compact Windows floating status widget for the Codex desktop app. It stays on top, follows the Codex app lifecycle, and surfaces task status without pretending that undocumented usage data is always available.
 
-> Status colors: yellow means running, green means the latest task completed, red means failure/error/unresponsive/limit issue, and blue/white means Codex is open but idle.
+> Status lights: yellow flashing means running, green steady means the latest task completed, red/yellow alternating means failure or user action needed, and no bright lamp means Codex is open but idle.
 
 ## Features
 
@@ -23,7 +23,7 @@ Codex Status Orb is a compact Windows floating status widget for the Codex deskt
 ## Install
 
 ```powershell
-git clone https://github.com/your-name/codex-status-orb.git
+git clone https://github.com/z2596160623-cloud/codex-status-orb.git
 cd codex-status-orb
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1

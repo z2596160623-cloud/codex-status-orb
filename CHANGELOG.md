@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2
+
+- Fixed README clone URL and updated public release notes for the traffic-light UI.
+
 ## 0.1.1
 
 - Changed the default UI to a vertical three-light traffic signal.

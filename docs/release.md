@@ -2,7 +2,7 @@
 
 ## Release title
 
-Codex Status Orb v0.1.0
+Codex Status Orb v0.1.2
 
 ## Short description
 
@@ -20,10 +20,10 @@ Codex Status Orb is a compact Windows floating status widget for the Codex deskt
 
 首个公开版本，包含：
 
-- 圆角透明悬浮窗、拖拽、置顶、托盘。
+- 竖向三灯交通灯悬浮窗、拖拽、置顶、托盘。
 - Codex 进程/窗口检测。
 - 本地 session/log 保守状态检测。
-- 手动状态和手动 Usage 文本。
+- 手动状态和手动 Usage 文本；默认不读取不可靠 usage cache。
 - 设置页、开机自启、PyInstaller 打包脚本。
 
 Known limitations:
